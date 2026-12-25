@@ -25,4 +25,4 @@ Each project lives in its own directory and typically includes:
 
 ## License
 
-Unless otherwise noted inside a specific project folder, the OpenSCAD scripts and 3D models in this repository are shared under the Creative Commons Public Domain license.
+Unless otherwise noted inside a specific project folder, the OpenSCAD scripts and 3D models in this repository are shared under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license.
