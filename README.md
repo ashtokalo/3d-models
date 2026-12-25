@@ -5,7 +5,7 @@ Feel free to use these models or customize them to fit your own dimensions.
 
 ## Models Index
 
-* [Fuel Tank Cap 45×3mm](./Gas%20Tank%20Cap%2025170010000/README.md) - Parametric replacement fuel cap designed for lawnmower DDE LM 46-60D (OEM 25170010000, NGP / T475 / T6 engines).
+* [Fuel Tank Cap 45×3mm](./gas-tank-cap-25170010000/) - Parametric replacement fuel cap designed for lawnmower DDE LM 46-60D (OEM 25170010000, NGP / T475 / T6 engines).
 
 ## Repository Structure
 
