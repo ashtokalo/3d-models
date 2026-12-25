@@ -9,7 +9,7 @@ I took caliper measurements from the remaining ring and the tank neck, recreated
 <img src="./images/2axc-Fmz.jpeg" alt="Cap on Gas Tank" width="300">
 <img src="./images/DJijK6-O.jpeg" alt="Open Cap" width="300">
 
-It screwed onto the tank smoothly on the first try and is currently working great. Since many Chinese lawnmowers, trimmers, and tillers share similar tank threads, if you have a slightly different tank neck, you can easily customize the dimensions directly with [OpenSCAD](https://openscad.org/) locally or online at [MakerWorld](https://makerworld.com/ru/models/3910809-dde-lm-46-60d-gas-tank-cap-part-number-25170010000#profileId-4541820). Hope someone else finds it useful!
+It screwed onto the tank smoothly on the first try and is currently working great. Since many Chinese lawnmowers, trimmers, and tillers share similar tank threads, if you have a slightly different tank neck, you can easily customize the dimensions directly with [OpenSCAD](https://openscad.org/) locally or online at [MakerWorld](https://makerworld.com/ru/models/3910809-dde-lm-46-60d-gas-tank-cap-part-number-25170010000). Hope someone else finds it useful!
 
 ## My Print Settings & Test Result
 
